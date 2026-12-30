@@ -1,0 +1,5 @@
+﻿Algorithm,Brightness,Contrast,Entropy,Sharpness
+Original,42.66,44.25,6.39,512.21
+Gamma Correction,78.31,46.68,6.91,544.24
+Histogram Equalization,130.41,71.37,6.1,2790.0
+CLAHE,63.97,56.56,7.15,1120.4

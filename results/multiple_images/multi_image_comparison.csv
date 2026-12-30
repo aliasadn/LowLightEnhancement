@@ -1,0 +1,17 @@
+﻿Image,Algorithm,Brightness,Contrast,Entropy,Sharpness,Saturation,HF Variation
+low_light,Original,42.66,44.25,6.39,512.21,25.36,1.76
+low_light,Gamma Correction,93.26,45.52,6.95,527.96,13.25,2.87
+low_light,Histogram Equalization,130.41,71.37,6.1,2790.0,11.52,6.49
+low_light,CLAHE,63.97,56.56,7.15,1120.4,21.48,4.08
+dark_ocean,Original,33.31,20.73,5.77,8.32,25.07,0.37
+dark_ocean,Gamma Correction,87.59,26.73,6.23,15.18,13.56,0.56
+dark_ocean,Histogram Equalization,131.62,71.09,5.66,269.97,9.94,1.3
+dark_ocean,CLAHE,56.69,40.09,6.73,41.8,15.52,0.83
+night_city,Original,61.92,42.18,6.77,1233.26,190.36,2.13
+night_city,Gamma Correction,112.72,37.21,6.89,1460.65,146.25,2.97
+night_city,Histogram Equalization,127.23,69.36,6.47,6468.56,119.31,3.34
+night_city,CLAHE,83.84,54.21,7.41,3790.77,160.16,3.89
+indoor_low_light,Original,26.31,11.81,5.18,47.12,78.85,0.93
+indoor_low_light,Gamma Correction,79.53,15.94,5.85,80.08,43.83,1.58
+indoor_low_light,Histogram Equalization,131.43,72.4,5.08,1855.2,27.71,7.51
+indoor_low_light,CLAHE,44.0,20.82,6.19,209.91,54.35,2.69
