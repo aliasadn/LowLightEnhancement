@@ -1,15 +1,30 @@
-# Low-Light Image Enhancement System
+# Low-Light Image Enhancement System 🌙
 
-A Python-based image processing application designed to improve the visual quality of low-light images using classical image enhancement algorithms.
+A Python-based image processing application designed to improve low-light images using classical image enhancement algorithms.
+
+## Application Preview
+
+### Image Enhancement Comparison
+
+![Image Comparison](screenshots/demo.png)
+
+### Performance Analysis
+
+![Performance Metrics](screenshots/metrics.png)
+
+### Color and Noise Analysis
+
+![Color and Noise Analysis](screenshots/charts.png)
 
 ## Features
 
-- Upload and process low-light images.
+- Upload low-light images.
 - Apply three image enhancement algorithms.
 - Adjust algorithm parameters.
 - Compare original and enhanced images.
 - Calculate image quality metrics.
-- Visualize image histograms and metric comparisons.
+- Visualize image histograms.
+- Analyze color saturation and high-frequency variation.
 - Download enhanced images.
 - Run experiments on multiple images.
 
@@ -29,7 +44,7 @@ Contrast Limited Adaptive Histogram Equalization improves local contrast while l
 
 ## Evaluation Metrics
 
-The application calculates the following metrics:
+The application calculates:
 
 - Brightness
 - Contrast
@@ -38,7 +53,7 @@ The application calculates the following metrics:
 - Saturation
 - High-Frequency Variation
 
-**Note:** High-Frequency Variation is an indicator of high-frequency image changes. It is not a direct noise measurement.
+**Note:** High-Frequency Variation is a statistical indicator, not a direct measurement of image noise. Image texture and edges can also affect it.
 
 PSNR and SSIM are not used because the experiments do not include corresponding ground-truth reference images.
 
@@ -61,6 +76,7 @@ LowLightEnhancement/
 ├── results/
 │   ├── single_image/
 │   └── multiple_images/
+├── screenshots/
 ├── utils/
 ├── app.py
 ├── compare_algorithms.py
@@ -72,10 +88,8 @@ LowLightEnhancement/
 
 ## Installation
 
-Clone the repository:
-
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/aliasadn/LowLightEnhancement.git
 cd LowLightEnhancement
 ```
 
@@ -100,13 +114,13 @@ streamlit run app.py
 
 ## Run Experiments
 
-Compare algorithms on a single image:
+Single-image comparison:
 
 ```bash
 python compare_algorithms.py
 ```
 
-Compare algorithms on multiple images:
+Multiple-image comparison:
 
 ```bash
 python compare_multiple_images.py
@@ -121,4 +135,4 @@ Generated images and experiment outputs are stored in:
 
 ## Project Goal
 
-The goal of this project is to implement and compare classical image processing techniques for low-light image enhancement and analyze their effects on brightness, contrast, detail, and color.
+The goal of this project is to implement and compare classical image processing techniques for low-light image enhancement and analyze their effects on brightness, contrast, image details, and color.
